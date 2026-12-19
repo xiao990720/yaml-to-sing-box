@@ -65,7 +65,9 @@
     {
       "type": "tun",
       "mtu": 1400,
-      "address": "172.19.0.1/30",
+      "address": [
+        "172.18.0.1/30"
+      ],
       "auto_route": true,
       "strict_route": false,
       "route_exclude_address": [
